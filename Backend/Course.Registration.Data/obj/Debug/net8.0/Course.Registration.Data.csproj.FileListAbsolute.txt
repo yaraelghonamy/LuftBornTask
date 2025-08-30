@@ -1,0 +1,12 @@
+D:\Studies\Test\Backend\Course.Registration.Data\bin\Debug\net8.0\Course.Registration.Data.deps.json
+D:\Studies\Test\Backend\Course.Registration.Data\bin\Debug\net8.0\Course.Registration.Data.dll
+D:\Studies\Test\Backend\Course.Registration.Data\bin\Debug\net8.0\Course.Registration.Data.pdb
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\Course.Registration.Data.csproj.AssemblyReference.cache
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\Course.Registration.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\Course.Registration.Data.AssemblyInfoInputs.cache
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\Course.Registration.Data.AssemblyInfo.cs
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\Course.Registration.Data.csproj.CoreCompileInputs.cache
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\Course.Registration.Data.dll
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\refint\Course.Registration.Data.dll
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\Course.Registration.Data.pdb
+D:\Studies\Test\Backend\Course.Registration.Data\obj\Debug\net8.0\ref\Course.Registration.Data.dll
